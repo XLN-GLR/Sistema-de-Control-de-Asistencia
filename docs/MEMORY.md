@@ -1,5 +1,6 @@
 # ESTADO VIVO DEL PROYECTO (MEMORY.md)
-**Proyecto:** Sistema de Control de Asistencia con Autenticación Biométrica Móvil y Plataforma Web  
+**Proyecto:** BioAsiste - Sistema de Control de Asistencia con Autenticación Biométrica Móvil y Plataforma Web  
+**Nombre Comercial:** BioAsiste  
 **Última Actualización:** 2026-11-27  
 
 ---

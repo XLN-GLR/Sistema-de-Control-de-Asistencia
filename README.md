@@ -1,4 +1,4 @@
-# Sistema de Control de Asistencia con Autenticación Biométrica Móvil y Plataforma Web
+# BioAsiste - Sistema de Control de Asistencia con Autenticación Biométrica Móvil y Plataforma Web
 
 Sistema integral de gestión y control de asistencia laboral para pequeñas y medianas empresas. Permite a los empleados registrar sus entradas y salidas desde sus dispositivos móviles Android compatibles mediante autenticación obligatoria por huella dactilar, con soporte total para trabajo sin conexión a Internet (Offline-First) y sincronización automática hacia una plataforma web centralizada de administración, supervisión y auditoría.
 

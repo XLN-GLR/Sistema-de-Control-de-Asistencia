@@ -1,5 +1,6 @@
 # DOCUMENTO DE REQUISITOS DEL PRODUCTO (PRD.md)
-**Proyecto:** Sistema de Control de Asistencia con Autenticación Biométrica Móvil y Plataforma Web  
+**Proyecto:** BioAsiste - Sistema de Control de Asistencia con Autenticación Biométrica Móvil y Plataforma Web  
+**Nombre Comercial:** BioAsiste  
 **Versión:** 1.0 (MVP)  
 **Estado:** Aprobado para Planificación  
 
