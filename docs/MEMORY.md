@@ -18,6 +18,7 @@
 - [x] Definición del modelo de datos PostgreSQL con políticas de inmutabilidad y auditoría.
 - [x] Redacción de reglas maestras de Antigravity en `AGENTS.md`.
 - [x] Desglose granular del plan de tareas en `TASKS.md` enfocado en la primera rebanada vertical.
+- [x] Creación del repositorio remoto en GitHub: `https://github.com/XLN-GLR/Sistema-de-Control-de-Asistencia` y sincronización de los 14 documentos iniciales.
 
 ---
 
