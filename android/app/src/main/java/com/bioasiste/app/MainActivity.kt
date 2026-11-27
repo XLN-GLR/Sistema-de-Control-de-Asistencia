@@ -1,9 +1,9 @@
 package com.bioasiste.app
 
 import android.os.Bundle
-import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.fragment.app.FragmentActivity
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Spacer
@@ -36,7 +36,7 @@ import com.bioasiste.app.presentation.theme.PrimaryBlue
  * Actividad principal de BioAsiste.
  * Aloja la navegación declarativa y los flujos de autenticación biométrica.
  */
-class MainActivity : ComponentActivity() {
+class MainActivity : FragmentActivity() {
 
     private val authRepository by lazy { AuthRepositoryImpl(applicationContext) }
     private val loginViewModel by lazy { LoginViewModel(authRepository) }

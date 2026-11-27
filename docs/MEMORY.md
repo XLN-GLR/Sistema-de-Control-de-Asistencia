@@ -7,8 +7,8 @@
 
 ## 1. ESTADO ACTUAL
 - **Fase Actual:** Fase 2 - Primera Rebanada Vertical (Vertical Slice 1: Registro de Entrada con Huella y Sincronización).
-- **Estado Global:** TASK-004 completada con éxito. Autenticación de empleado y vinculación segura de dispositivo implementadas en Android.
-- **Próximo Paso:** TASK-005: Módulo de seguridad biométrica en Android (`BiometricHelper` + `AndroidKeyStore`) para autenticación obligatoria `BIOMETRIC_STRONG` y generación de firma digital.
+- **Estado Global:** TASK-005 completada con éxito. Módulo biométrico con BiometricPrompt (BIOMETRIC_STRONG) y firma asimétrica en AndroidKeyStore integrado.
+- **Próximo Paso:** TASK-006: Implementación de la base de datos local SQLite con Room (`AttendanceEventEntity`, `AttendanceDao`) para almacenamiento inmutable offline con `sync_status`.
 
 ---
 
@@ -25,6 +25,7 @@
 - [x] **TASK-002:** Inicialización de la aplicación móvil Android en `android/` con Gradle Kotlin DSL, Jetpack Compose Material 3, configuración de Room, WorkManager, AndroidX Biometric, Android KeyStore, `BioAsisteApp`, `MainActivity` y tema corporativo.
 - [x] **TASK-003:** Inicialización del panel web Next.js en `web/` con TypeScript, Tailwind CSS, utilitarios de `@supabase/ssr` para cliente, servidor y middleware, tipos de base de datos, página de login profesional y dashboard con tarjetas KPI.
 - [x] **TASK-004:** Implementación de inicio de sesión de empleados en Android (`LoginScreen`, `LoginViewModel`), almacenamiento seguro de tokens con `EncryptedSharedPreferences` (`SecurityStorage`), verificación de sensor de huella de hardware (`DeviceHardwareChecker`) y registro del teléfono en `AuthRepository`.
+- [x] **TASK-005:** Implementación del módulo biométrico y criptográfico (`BiometricCryptoManager`, `BiometricAuthManager`, `BiometricAuthResult`) con autenticación obligatoria `BIOMETRIC_STRONG` mediante `BiometricPrompt`, claves ECDSA en `AndroidKeyStore` y firma digital del payload sin PIN alternativo.
 
 ---
 
