@@ -1,8 +1,10 @@
 package com.bioasiste.app.data.repository
 
+import android.content.Context
 import com.bioasiste.app.data.local.dao.AttendanceDao
 import com.bioasiste.app.data.local.entity.AttendanceEventEntity
 import com.bioasiste.app.data.local.entity.SyncStatus
+import com.bioasiste.app.workers.SyncScheduler
 import kotlinx.coroutines.flow.Flow
 import java.text.SimpleDateFormat
 import java.util.Date
@@ -27,9 +29,11 @@ interface AttendanceRepository {
 
 /**
  * Implementación del repositorio de asistencia conectado a Room (Offline-First).
+ * Despacha automáticamente tareas a WorkManager para sincronización garantizada.
  */
 class AttendanceRepositoryImpl(
-    private val attendanceDao: AttendanceDao
+    private val attendanceDao: AttendanceDao,
+    private val context: Context? = null
 ) : AttendanceRepository {
 
     private val isoDateFormat = SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'", Locale.US).apply {
@@ -60,6 +64,12 @@ class AttendanceRepositoryImpl(
             )
 
             attendanceDao.insertEvent(entity)
+
+            // Despachar sincronización inmediata en segundo plano con WorkManager
+            context?.let { ctx ->
+                SyncScheduler.scheduleImmediateSync(ctx)
+            }
+
             Result.success(entity)
         } catch (e: Exception) {
             Result.failure(e)

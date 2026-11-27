@@ -7,8 +7,8 @@
 
 ## 1. ESTADO ACTUAL
 - **Fase Actual:** Fase 2 - Primera Rebanada Vertical (Vertical Slice 1: Registro de Entrada con Huella y Sincronización).
-- **Estado Global:** TASK-007 completada con éxito. Pantalla de marcación de Entrada con huella dactilar, reloj en vivo y control de estado offline/online implementada en Android.
-- **Próximo Paso:** TASK-008: Worker en segundo plano (`SyncAttendanceWorker`) para sincronización idempotente hacia Supabase con retroceso exponencial.
+- **Estado Global:** TASK-008 completada con éxito. Motor de sincronización en segundo plano con WorkManager (SyncAttendanceWorker + SyncScheduler) implementado con retroceso exponencial e idempotencia.
+- **Próximo Paso:** TASK-009: Pantalla administrativa de monitoreo en Next.js para visualizar en tiempo real la marcación ingresada desde el teléfono.
 
 ---
 
@@ -28,6 +28,7 @@
 - [x] **TASK-005:** Implementación del módulo biométrico y criptográfico (`BiometricCryptoManager`, `BiometricAuthManager`, `BiometricAuthResult`) con autenticación obligatoria `BIOMETRIC_STRONG` mediante `BiometricPrompt`, claves ECDSA en `AndroidKeyStore` y firma digital del payload sin PIN alternativo.
 - [x] **TASK-006:** Implementación de persistencia local en SQLite con Room (`AttendanceEventEntity`, `AttendanceDao`, `BioAsisteDatabase`) con inmutabilidad estricta (sin UPDATE/DELETE de marcaciones) y seguimiento de estados offline (`SyncStatus.PENDING`, `SYNCED`, `FAILED`).
 - [x] **TASK-007:** Implementación de la pantalla de marcación de Entrada (`AttendanceScreen`, `AttendanceViewModel`, `AttendanceRepositoryImpl`) con reloj digital en tiempo real, banner de conectividad/pendientes, botón biométrico con huella y visualización del último evento local.
+- [x] **TASK-008:** Implementación del motor de sincronización en segundo plano con Android WorkManager (`SyncAttendanceWorker`, `SyncScheduler`) con restricción de red `NetworkType.CONNECTED`, política de retroceso exponencial (`BackoffPolicy.EXPONENTIAL`), manejo de conflicto HTTP 409 idempotente y despacho automático tras el guardado en Room.
 
 ---
 

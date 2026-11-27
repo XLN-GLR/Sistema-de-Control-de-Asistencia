@@ -28,7 +28,7 @@ Convenciones de estado:
 - [x] **TASK-005 (Android - Biometric & Keystore):** Módulo de seguridad biométrica en Android (`BiometricHelper` + `AndroidKeyStore`) para autenticación obligatoria `BIOMETRIC_STRONG` y generación de firma digital.
 - [x] **TASK-006 (Android - Room DB):** Implementación de la base de datos local SQLite con Room (`AttendanceEventEntity`, `AttendanceDao`) para almacenamiento inmutable offline con `sync_status`.
 - [x] **TASK-007 (Android - UI Marcación):** Pantalla de marcación de Entrada en Jetpack Compose conectada a Room y al componente biométrico, con retroalimentación visual de estado offline/online.
-- [ ] **TASK-008 (Android - WorkManager Sync):** Worker en segundo plano (`SyncAttendanceWorker`) para sincronización idempotente hacia Supabase con retroceso exponencial.
+- [x] **TASK-008 (Android - WorkManager Sync):** Worker en segundo plano (`SyncAttendanceWorker`) para sincronización idempotente hacia Supabase con retroceso exponencial.
 - [ ] **TASK-009 (Web - Dashboard Admin):** Pantalla administrativa de monitoreo en Next.js para visualizar en tiempo real la marcación ingresada desde el teléfono.
 - [ ] **TASK-010 (Pruebas de la Rebanada 1):** Prueba integral de la rebanada vertical: Modo avión -> Marcación con huella -> Reactivación de red -> Sincronización -> Verificación en Web.
 

@@ -29,7 +29,7 @@ class MainActivity : FragmentActivity() {
 
     private val attendanceRepository by lazy {
         val app = application as BioAsisteApp
-        AttendanceRepositoryImpl(app.database.attendanceDao())
+        AttendanceRepositoryImpl(app.database.attendanceDao(), applicationContext)
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
