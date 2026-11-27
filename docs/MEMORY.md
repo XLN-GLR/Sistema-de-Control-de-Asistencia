@@ -6,9 +6,9 @@
 ---
 
 ## 1. ESTADO ACTUAL
-- **Fase Actual:** Fase 0 - Investigación, PRD, Arquitectura y Planificación.
-- **Estado Global:** Fundamentos de ingeniería completados al 100%. Workspace inspeccionado y validado (directorio limpio). Suite documental inicial creada.
-- **Próximo Paso:** Aprobación del plan y ejecución de la primera tarea técnica (**TASK-001: Estructuración del Workspace y Configuración de Proyectos Base**).
+- **Fase Actual:** Fase 1 - Configuración Base de Proyectos (Setup).
+- **Estado Global:** TASK-001 completada exitosamente. Esquema SQL base con 7 tablas, inmutabilidad y políticas RLS creado y validado en `supabase/migrations/20261127000000_initial_schema.sql`.
+- **Próximo Paso:** TASK-002: Inicialización de la aplicación móvil Android (Estructura base Kotlin, Jetpack Compose, configuración de Gradle con dependencias de Room, Biometric, Keystore, WorkManager y Supabase).
 
 ---
 
@@ -20,6 +20,8 @@
 - [x] Redacción de reglas maestras de Antigravity en `AGENTS.md`.
 - [x] Desglose granular del plan de tareas en `TASKS.md` enfocado en la primera rebanada vertical.
 - [x] Creación del repositorio remoto en GitHub: `https://github.com/XLN-GLR/Sistema-de-Control-de-Asistencia` y sincronización de los 14 documentos iniciales.
+- [x] Adopción del nombre comercial **BioAsiste** en toda la documentación oficial.
+- [x] **TASK-001:** Creación y validación del script de migración SQL `20261127000000_initial_schema.sql` con 7 tablas, triggers de inmutabilidad (*Append-Only*), detección de *Time Drift* y políticas RLS estrictas.
 
 ---
 
