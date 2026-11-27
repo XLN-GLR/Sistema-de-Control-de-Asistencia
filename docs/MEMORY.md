@@ -7,8 +7,8 @@
 
 ## 1. ESTADO ACTUAL
 - **Fase Actual:** Fase 2 - Primera Rebanada Vertical (Vertical Slice 1: Registro de Entrada con Huella y Sincronización).
-- **Estado Global:** TASK-006 completada con éxito. Base de datos Room (SQLite) implementada con inmutabilidad y control de estados de sincronización offline.
-- **Próximo Paso:** TASK-007: Pantalla de marcación de Entrada en Jetpack Compose conectada a Room y al componente biométrico, con retroalimentación visual de estado offline/online.
+- **Estado Global:** TASK-007 completada con éxito. Pantalla de marcación de Entrada con huella dactilar, reloj en vivo y control de estado offline/online implementada en Android.
+- **Próximo Paso:** TASK-008: Worker en segundo plano (`SyncAttendanceWorker`) para sincronización idempotente hacia Supabase con retroceso exponencial.
 
 ---
 
@@ -27,6 +27,7 @@
 - [x] **TASK-004:** Implementación de inicio de sesión de empleados en Android (`LoginScreen`, `LoginViewModel`), almacenamiento seguro de tokens con `EncryptedSharedPreferences` (`SecurityStorage`), verificación de sensor de huella de hardware (`DeviceHardwareChecker`) y registro del teléfono en `AuthRepository`.
 - [x] **TASK-005:** Implementación del módulo biométrico y criptográfico (`BiometricCryptoManager`, `BiometricAuthManager`, `BiometricAuthResult`) con autenticación obligatoria `BIOMETRIC_STRONG` mediante `BiometricPrompt`, claves ECDSA en `AndroidKeyStore` y firma digital del payload sin PIN alternativo.
 - [x] **TASK-006:** Implementación de persistencia local en SQLite con Room (`AttendanceEventEntity`, `AttendanceDao`, `BioAsisteDatabase`) con inmutabilidad estricta (sin UPDATE/DELETE de marcaciones) y seguimiento de estados offline (`SyncStatus.PENDING`, `SYNCED`, `FAILED`).
+- [x] **TASK-007:** Implementación de la pantalla de marcación de Entrada (`AttendanceScreen`, `AttendanceViewModel`, `AttendanceRepositoryImpl`) con reloj digital en tiempo real, banner de conectividad/pendientes, botón biométrico con huella y visualización del último evento local.
 
 ---
 
