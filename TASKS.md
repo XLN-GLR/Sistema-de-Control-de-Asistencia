@@ -17,7 +17,7 @@ Convenciones de estado:
 ## FASE 1: CONFIGURACIÓN BASE DE PROYECTOS (SETUP)
 - [x] **TASK-001:** Inicialización del proyecto backend en Supabase (Esquema SQL inicial: tablas `profiles`, `devices`, `shifts`, `attendance_events`, `attendance_corrections`, `audit_logs` con RLS habilitado).
 - [x] **TASK-002:** Inicialización de la aplicación móvil Android (Estructura base Kotlin, Jetpack Compose, configuración de Gradle con dependencias de Room, Biometric, Keystore, WorkManager y Supabase).
-- [ ] **TASK-003:** Inicialización del panel web Next.js (TypeScript, Tailwind CSS, integración de `@supabase/ssr` y componentes de autenticación básica).
+- [x] **TASK-003:** Inicialización del panel web Next.js (TypeScript, Tailwind CSS, integración de `@supabase/ssr` y componentes de autenticación básica).
 
 ---
 
