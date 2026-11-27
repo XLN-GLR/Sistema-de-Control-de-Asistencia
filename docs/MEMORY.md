@@ -1,0 +1,34 @@
+# ESTADO VIVO DEL PROYECTO (MEMORY.md)
+**Proyecto:** Sistema de Control de Asistencia con Autenticación Biométrica Móvil y Plataforma Web  
+**Última Actualización:** 2026-11-27  
+
+---
+
+## 1. ESTADO ACTUAL
+- **Fase Actual:** Fase 0 - Investigación, PRD, Arquitectura y Planificación.
+- **Estado Global:** Fundamentos de ingeniería completados al 100%. Workspace inspeccionado y validado (directorio limpio). Suite documental inicial creada.
+- **Próximo Paso:** Aprobación del plan y ejecución de la primera tarea técnica (**TASK-001: Estructuración del Workspace y Configuración de Proyectos Base**).
+
+---
+
+## 2. HITOS COMPLETADOS
+- [x] Inspección y validación del espacio de trabajo (sin archivos previos que puedan perderse).
+- [x] Investigación oficial sobre la limitación de modalidad de `BiometricPrompt` en Android y solución arquitectónica adoptada (ADR-001).
+- [x] Elaboración de PRD, Arquitectura, Sistema de Diseño, Plan de Pruebas y Políticas de Seguridad.
+- [x] Definición del modelo de datos PostgreSQL con políticas de inmutabilidad y auditoría.
+- [x] Redacción de reglas maestras de Antigravity en `AGENTS.md`.
+- [x] Desglose granular del plan de tareas en `TASKS.md` enfocado en la primera rebanada vertical.
+
+---
+
+## 3. DECISIONES CONFIRMADAS
+1. **Biometría:** Utilizar `androidx.biometric.BiometricPrompt` con `BIOMETRIC_STRONG` obligatorio y verificación previa de hardware de huella (`PackageManager.FEATURE_FINGERPRINT`). Descartar APIs deprecadas.
+2. **Sincronización:** Modelo *Offline-First* con Room DB, `WorkManager` con retroceso exponencial e idempotencia basada en UUIDs generados por el cliente.
+3. **Inmutabilidad:** Las marcaciones originales en `attendance_events` son de solo inserción (Append-Only); las correcciones se gestionan en `attendance_corrections`.
+4. **Backend:** Supabase PostgreSQL con RLS estricto; claves `service_role` restringidas al servidor.
+
+---
+
+## 4. PROBLEMAS CONOCIDOS Y MONITOREADOS
+- **Dispositivos con Desbloqueo Facial 3D:** Los dispositivos de gama alta que cuenten con sensores biométricos de hardware Class 3 (ej. Pixel 4) compartirán la categoría `BIOMETRIC_STRONG`. Se mitiga mediante la verificación de presencia de hardware de huella y directriz corporativa de enrolamiento.
+- **Desfase Horario (Time Drift):** Empleados que manipulen manualmente la hora del teléfono para falsear entradas. Se mitiga mediante la doble marca de tiempo (`timestamp_captured` vs `timestamp_received`) y generación de alerta `TIME_DRIFT_ALERT` en el servidor si la diferencia supera 5 minutos.
