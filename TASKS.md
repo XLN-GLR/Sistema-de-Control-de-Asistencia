@@ -24,7 +24,7 @@ Convenciones de estado:
 ## FASE 2: PRIMERA REBANADA VERTICAL (VERTICAL SLICE 1: REGISTRO DE ENTRADA CON HUELLA Y SINCRONIZACIÓN)
 *Objetivo de la rebanada:* Demostrar el flujo completo funcional: Inicio de sesión del empleado -> Vinculación y verificación de hardware de huella -> Marcación de Entrada con huella dactilar -> Guardado local en Room -> Sincronización automática con WorkManager -> Visualización en tiempo real en el panel web administrativo.
 
-- [ ] **TASK-004 (Android - Auth & Device):** Pantalla de inicio de sesión del empleado en Android con Supabase Auth y registro seguro del dispositivo (`devices`).
+- [x] **TASK-004 (Android - Auth & Device):** Pantalla de inicio de sesión del empleado en Android con Supabase Auth y registro seguro del dispositivo (`devices`).
 - [ ] **TASK-005 (Android - Biometric & Keystore):** Módulo de seguridad biométrica en Android (`BiometricHelper` + `AndroidKeyStore`) para autenticación obligatoria `BIOMETRIC_STRONG` y generación de firma digital.
 - [ ] **TASK-006 (Android - Room DB):** Implementación de la base de datos local SQLite con Room (`AttendanceEventEntity`, `AttendanceDao`) para almacenamiento inmutable offline con `sync_status`.
 - [ ] **TASK-007 (Android - UI Marcación):** Pantalla de marcación de Entrada en Jetpack Compose conectada a Room y al componente biométrico, con retroalimentación visual de estado offline/online.

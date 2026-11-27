@@ -7,8 +7,8 @@
 
 ## 1. ESTADO ACTUAL
 - **Fase Actual:** Fase 2 - Primera Rebanada Vertical (Vertical Slice 1: Registro de Entrada con Huella y Sincronización).
-- **Estado Global:** Fase 1 completada al 100% (Backend Supabase, App Android y Panel Web Next.js inicializados y vinculados).
-- **Próximo Paso:** TASK-004: Pantalla de inicio de sesión del empleado en Android con Supabase Auth y registro seguro del dispositivo (`devices`).
+- **Estado Global:** TASK-004 completada con éxito. Autenticación de empleado y vinculación segura de dispositivo implementadas en Android.
+- **Próximo Paso:** TASK-005: Módulo de seguridad biométrica en Android (`BiometricHelper` + `AndroidKeyStore`) para autenticación obligatoria `BIOMETRIC_STRONG` y generación de firma digital.
 
 ---
 
@@ -24,6 +24,7 @@
 - [x] **TASK-001:** Creación y validación del script de migración SQL `20261127000000_initial_schema.sql` con 7 tablas, triggers de inmutabilidad (*Append-Only*), detección de *Time Drift* y políticas RLS estrictas.
 - [x] **TASK-002:** Inicialización de la aplicación móvil Android en `android/` con Gradle Kotlin DSL, Jetpack Compose Material 3, configuración de Room, WorkManager, AndroidX Biometric, Android KeyStore, `BioAsisteApp`, `MainActivity` y tema corporativo.
 - [x] **TASK-003:** Inicialización del panel web Next.js en `web/` con TypeScript, Tailwind CSS, utilitarios de `@supabase/ssr` para cliente, servidor y middleware, tipos de base de datos, página de login profesional y dashboard con tarjetas KPI.
+- [x] **TASK-004:** Implementación de inicio de sesión de empleados en Android (`LoginScreen`, `LoginViewModel`), almacenamiento seguro de tokens con `EncryptedSharedPreferences` (`SecurityStorage`), verificación de sensor de huella de hardware (`DeviceHardwareChecker`) y registro del teléfono en `AuthRepository`.
 
 ---
 
