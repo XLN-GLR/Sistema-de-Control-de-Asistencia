@@ -7,8 +7,8 @@
 
 ## 1. ESTADO ACTUAL
 - **Fase Actual:** Fase 1 - Configuración Base de Proyectos (Setup).
-- **Estado Global:** TASK-001 completada exitosamente. Esquema SQL base con 7 tablas, inmutabilidad y políticas RLS creado y validado en `supabase/migrations/20261127000000_initial_schema.sql`.
-- **Próximo Paso:** TASK-002: Inicialización de la aplicación móvil Android (Estructura base Kotlin, Jetpack Compose, configuración de Gradle con dependencias de Room, Biometric, Keystore, WorkManager y Supabase).
+- **Estado Global:** TASK-002 completada exitosamente. Estructura Android base inicializada en Kotlin con Jetpack Compose, Material 3, dependencias configuradas (Room, Biometric, Keystore, WorkManager) y arquitectura de paquetes creada.
+- **Próximo Paso:** TASK-003: Inicialización del panel web Next.js (TypeScript, Tailwind CSS, integración de `@supabase/ssr` y componentes de autenticación básica).
 
 ---
 
@@ -22,6 +22,7 @@
 - [x] Creación del repositorio remoto en GitHub: `https://github.com/XLN-GLR/Sistema-de-Control-de-Asistencia` y sincronización de los 14 documentos iniciales.
 - [x] Adopción del nombre comercial **BioAsiste** en toda la documentación oficial.
 - [x] **TASK-001:** Creación y validación del script de migración SQL `20261127000000_initial_schema.sql` con 7 tablas, triggers de inmutabilidad (*Append-Only*), detección de *Time Drift* y políticas RLS estrictas.
+- [x] **TASK-002:** Inicialización de la aplicación móvil Android en `android/` con Gradle Kotlin DSL, Jetpack Compose Material 3, configuración de Room, WorkManager, AndroidX Biometric, Android KeyStore, `BioAsisteApp`, `MainActivity` y tema corporativo.
 
 ---
 
